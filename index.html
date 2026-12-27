@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Albin Sayyid Agnar portfolio</title>
+<meta name="claude:search" content="Portfolio website of Albin Sayyid Agnar, a content strategist, copywriter and content writer. Visitors open the problem they have, read three case studies with real results, switch ad lines between Indonesian and English, and send a project enquiry. Black and white with oversized type and rounded black panels. Also a freelance writer site or online CV.">
+<meta name="description" content="Content strategy from someone who also writes the content. Social media, ads, campaigns and SEO articles, in Indonesian and English.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap">
+<!-- Use the visitor's saved light or dark choice before the page is drawn -->
+<script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fff,#0c0c0c);
+  --ink:light-dark(#111,#f4f4f4);
+  --soft:light-dark(#5f5f5f,#a8a8a8);
+  --line:light-dark(#d4d4d4,#383838);
+  --blue:light-dark(#2340e8,#a3b3ff);
+  --panel:light-dark(#111,#1d1d1d);
+  --gut:max(16px,3.4vw);
+  --sans:"Inter Tight","Helvetica Neue",Arial,sans-serif;
+  --serif:"Newsreader",Georgia,serif;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 var(--sans);overflow-x:clip}
+[hidden]{display:none!important}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-weight:500;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(36px,4.5vw,72px)}
+h2{font-size:clamp(40px,6.6vw,96px)}
+h3{font-size:clamp(23px,2.1vw,30px);line-height:1.15;letter-spacing:-.02em}
+p{max-width:60ch}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.band{padding:clamp(72px,9vw,140px) var(--gut)}
+.lead{margin-top:20px;font-size:clamp(19px,1.7vw,24px);line-height:1.4;max-width:46ch}
+.panel{--bg:var(--panel);--ink:#fff;--soft:#b0b0b0;--line:#444;--blue:#a3b3ff;margin-inline:clamp(0px,1.2vw,18px);border-radius:clamp(26px,3vw,44px);background:var(--panel);color:#fff;padding-inline:max(16px,2.4vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:2px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--bg);font:500 17px/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn.wa{gap:.35em;flex-wrap:wrap}
+.btn:hover,.pill:hover,a.row:hover .pill{background:var(--bg);color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:8px 20px;border:1.5px solid var(--ink);border-radius:99px;font-size:16px;font-weight:500;white-space:nowrap;text-decoration:none;transition:background .2s,color .2s}
+.pill:hover,a.row:hover .pill{background:var(--ink);color:var(--bg)}
+.text{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+
+/* TK = "to come". Search for class="tk" to find everything that needs your details. */
+.tk{border:1.5px dashed var(--blue);border-radius:8px;color:var(--blue);padding:1px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.draft{padding:8px 16px;background:light-dark(#2340e8,#a3b3ff);color:light-dark(#fff,#111);font-size:14px;text-align:center;max-width:none}
+
+/* Header: a frosted glass bar that floats over the page */
+header{position:sticky;top:0;z-index:5;padding:10px max(8px,calc(var(--gut) - 20px)) 0;pointer-events:none}
+header nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:5px 6px 5px 20px;border:1px solid light-dark(rgb(0 0 0/.08),rgb(255 255 255/.13));border-radius:99px;background:light-dark(rgb(255 255 255/.64),rgb(30 30 30/.66));-webkit-backdrop-filter:blur(18px) saturate(1.7);backdrop-filter:blur(18px) saturate(1.7);box-shadow:inset 0 1px 0 light-dark(rgb(255 255 255/.8),rgb(255 255 255/.1)),0 6px 24px rgb(0 0 0/.07);pointer-events:auto}
+header a:not(.btn){display:flex;gap:.28em;align-items:center;min-height:44px;font-size:16px;font-weight:500;text-decoration:none}
+header a:not(.btn):hover{text-decoration:underline;text-decoration-thickness:1.5px}
+header .btn{min-height:44px;padding:8px 18px;border:0;font-size:16px;background:light-dark(rgb(0 0 0/.08),rgb(255 255 255/.15));color:var(--ink)}
+header .btn:hover{background:var(--ink);color:var(--bg)}
+header .end{display:flex;align-items:center;gap:6px}
+.mode{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer;transition:background .2s}
+.mode:hover{background:light-dark(rgb(0 0 0/.08),rgb(255 255 255/.15))}
+.mode svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mode[data-now=dark] .moon,.mode[data-now=light] .sun{display:none}
+@media(prefers-reduced-transparency:reduce){header nav{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}}
+
+/* Hero */
+.hero{display:grid;gap:clamp(28px,5vh,64px);padding:clamp(28px,4vw,56px) var(--gut) clamp(52px,6vw,96px)}
+.hero h1{font-size:clamp(46px,6.5vw,136px);line-height:.98;letter-spacing:-.045em}
+.hero .lead{margin-top:0}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:30px}
+
+/* Statement */
+.say{font-size:clamp(33px,5.3vw,80px);font-weight:500;line-height:1.08;letter-spacing:-.035em;max-width:none}
+.say i,.say span{display:inline-block}
+.say i{font-family:var(--serif);font-weight:400;letter-spacing:-.025em}
+.stops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.stops li{border:1.5px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:10px;align-content:start}
+.stops .tk{justify-self:start}
+.past{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;align-items:end;margin-top:clamp(64px,8vw,120px)}
+
+/* Work */
+.row{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.3fr) 172px;gap:18px clamp(20px,3vw,48px);align-items:start;padding:24px 0;border-top:1.5px solid var(--line);color:inherit;text-decoration:none}
+.rows{margin-top:48px;border-bottom:1.5px solid var(--line)}
+.row .pill{justify-self:end}
+.row p{color:var(--soft);margin-top:12px;font-size:19px}
+.thumb{aspect-ratio:16/10;border-radius:16px;padding:clamp(18px,2.2vw,32px);display:flex;flex-direction:column;justify-content:space-between;background:var(--panel);color:#fff;overflow:hidden}
+.thumb.tk{background:none;color:var(--blue);justify-content:end;font-size:22px;line-height:1.2;border-radius:16px;padding:22px}
+.thumb s{color:#a6a6a6;text-decoration-color:#8ea1ff;text-decoration-thickness:2px;font-size:17px}
+.thumb strong{font-weight:500;font-size:clamp(23px,2.35vw,35px);line-height:1.08;letter-spacing:-.03em}
+
+/* Moving line: it follows your scroll, so it never moves on its own */
+.line{overflow:hidden;padding-block:12px}
+.line div{display:flex;width:max-content}
+.line p{display:flex;flex:none;max-width:none;margin:0}
+.line img{flex:none;width:clamp(80px,8vw,104px);height:auto;margin-right:clamp(36px,5vw,72px);border-radius:50%;box-shadow:0 0 0 1.5px var(--line)}
+
+/* Services */
+details{border-top:1.5px solid var(--line)}
+.needs{margin-top:48px;border-bottom:1.5px solid var(--line)}
+summary{display:grid;grid-template-columns:minmax(0,1fr) auto 28px;gap:8px 28px;align-items:center;padding:26px 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary q{font-size:clamp(26px,3.5vw,50px);font-weight:500;line-height:1.08;letter-spacing:-.03em;quotes:none}
+summary small{font-size:17px;color:var(--soft)}
+summary::after{content:"";width:22px;height:22px;background:linear-gradient(currentColor,currentColor) 50%/100% 2.5px no-repeat,linear-gradient(currentColor,currentColor) 50%/2.5px 100% no-repeat}
+[open]>summary::after{background-size:100% 2.5px,0 0}
+.in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:18px clamp(20px,3vw,48px);align-items:start;padding:4px 0 34px;font-size:19px}
+.in div{display:flex;flex-wrap:wrap;gap:10px}
+.get{color:var(--soft)}
+
+.steps{margin-top:48px}
+.steps li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px clamp(20px,3vw,48px);align-items:baseline;padding:22px 0;border-top:1.5px solid var(--line)}
+.steps h3{font-size:clamp(30px,3.8vw,54px);letter-spacing:-.035em}
+
+/* Quotes */
+.quotes{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:40px}
+.quotes li{flex:0 0 100%;scroll-snap-align:start}
+.quotes p{font-size:clamp(28px,4vw,58px);line-height:1.12;letter-spacing:-.03em;font-weight:500;max-width:27ch}
+.quotes .tk{border:0;padding:0;text-decoration:underline dashed 2px;text-underline-offset:.16em}
+.quotes small{display:block;margin-top:22px;font-size:17px}
+.ctl{display:flex;gap:10px;margin-top:28px}
+.ctl button{width:48px;height:48px;border:1.5px solid var(--ink);border-radius:50%;background:none;color:inherit;font:500 20px/1 var(--sans);cursor:pointer}
+.ctl button:hover{background:var(--ink);color:var(--bg)}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px clamp(20px,4vw,64px);align-items:end}
+.photo{display:grid;place-items:end start;aspect-ratio:4/5;max-height:620px;width:100%;padding:22px;border-radius:26px;font-size:22px}
+.about h2{font-size:clamp(36px,4.8vw,70px)}
+.about p+p{margin-top:16px}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:end}
+footer{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;padding:26px var(--gut)}
+.dock{display:none}
+
+/* Case study */
+.facts{display:flex;flex-wrap:wrap;gap:14px 48px;margin-top:36px}
+.facts dt{color:var(--soft);font-size:16px}
+.facts div{max-width:34ch}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border:1.5px solid var(--ink);border-radius:99px}
+.seg button{min-height:44px;padding:6px 20px;border:0;border-radius:99px;background:none;color:inherit;font:500 16px var(--sans);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:14px clamp(20px,3vw,48px);padding-top:24px;border-top:1.5px solid var(--line)}
+.story+.story{margin-top:56px}
+.story h2{font-size:clamp(30px,3.8vw,54px)}
+.story p{font-size:20px}
+.story p+p{margin-top:14px}
+.site{margin-top:26px;background:#fff;color:#111;border-radius:18px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;gap:12px;padding:16px clamp(18px,4vw,44px);border-bottom:1px solid #ddd;font-weight:600}
+.page{min-height:420px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:22px;padding:clamp(28px,5vw,64px) clamp(18px,4vw,44px)}
+.page .h{max-width:20ch;font-weight:600;font-size:clamp(31px,5vw,66px);line-height:1.06;letter-spacing:-.035em}
+.page.b .h{max-width:27ch;font-size:clamp(26px,3.4vw,42px)}
+.page .go{padding:13px 24px;background:#111;color:#fff;border-radius:99px;font-weight:500}
+.mark{cursor:pointer;background:linear-gradient(#c3ceff,#c3ceff) 0 100%/100% .16em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .2s}
+.mark:hover,.mark[aria-pressed=true]{background-size:100% 100%}
+.mark:focus-visible{outline-color:#2340e8}
+.go .mark{background-image:linear-gradient(#2340e8,#2340e8)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px clamp(20px,3vw,48px);align-items:start;min-height:170px;padding-top:28px}
+.why b{font-weight:500;font-size:clamp(24px,2.4vw,34px);line-height:1.1;letter-spacing:-.025em}
+.why p{font-size:20px}
+.tools{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:28px}
+
+/* Real work: photos, numbers, galleries */
+img{max-width:100%;display:block}
+.top{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:36px clamp(28px,6vw,96px);align-items:start}
+.nums{display:grid;gap:14px}
+.nums div{display:grid;gap:2px;padding-top:12px;border-top:1.5px solid var(--line);align-content:start}
+.nums dt{font-size:clamp(30px,3vw,46px);font-weight:500;letter-spacing:-.035em;line-height:1.05}
+.nums dd{color:var(--soft);font-size:17px;line-height:1.35}
+.nums.wide{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px;margin-top:44px}
+.nums.wide dt{font-size:clamp(36px,4.6vw,68px)}
+.stops{grid-template-columns:repeat(4,minmax(0,1fr))}
+.stops small{font-size:16px;color:var(--soft)}
+.thumb.pic{padding:0;flex-direction:row;justify-content:stretch}
+.thumb.pic img{flex:1 1 0;width:0;height:100%;object-fit:cover;transition:transform .4s}
+a.row:hover .pic img{transform:scale(1.03)}
+.clients{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:44px;padding-top:24px;border-top:1.5px solid var(--line)}
+.clients h3{margin-bottom:10px}
+.clients li{color:var(--soft)}
+.pub{margin-top:48px;border-bottom:1.5px solid var(--line)}
+.pub li{border-top:1.5px solid var(--line)}
+.pub a,.pub div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;align-items:baseline;padding:20px 0;text-decoration:none}
+.pub b{font-size:clamp(21px,2.1vw,29px);font-weight:500;line-height:1.2;letter-spacing:-.02em}
+.pub a:hover b{text-decoration:underline;text-decoration-thickness:2px}
+.pub span{color:var(--soft)}
+.pub small{grid-column:1/-1;font-size:17px;color:var(--soft)}
+img.photo{display:block;object-fit:cover;object-position:50% 20%;padding:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:16px;margin-top:32px;align-items:start}
+.gal img{width:100%;border-radius:14px}
+.gal figcaption{margin-top:8px;font-size:17px;color:var(--soft)}
+.gal.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gal a{text-decoration:none}
+.ad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px clamp(20px,4vw,64px);align-items:center;margin-top:28px}
+.ad img{width:100%;border-radius:18px}
+.lines{display:grid;gap:18px;justify-items:start;font-size:clamp(23px,2.6vw,38px);font-weight:500;line-height:1.2;letter-spacing:-.025em}
+.lines .mark{background-image:linear-gradient(#4b5fd6,#4b5fd6)}
+
+@media(max-width:860px){
+  .row{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.row .pill{grid-column:2;justify-self:start}
+  .in{grid-template-columns:minmax(0,1fr)}
+  .contact,.top{grid-template-columns:minmax(0,1fr)}.stops,.clients{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .stops,.clients,.ad,.row,.about,.story,.why,.steps li{grid-template-columns:minmax(0,1fr)}
+  .row .pill{grid-column:auto;justify-self:start}
+  summary{grid-template-columns:minmax(0,1fr) 24px}summary small{grid-row:2}
+  .photo{max-width:300px}
+  header a:not(.btn){font-size:16px;white-space:nowrap}
+  header .btn,header .rest{display:none}
+  header nav{padding-inline:18px 6px;gap:8px}
+  .dock{display:block;position:sticky;bottom:0;z-index:5;padding:10px 16px max(10px,env(safe-area-inset-bottom));background:var(--bg);border-top:1.5px solid var(--line)}
+  .dock .btn{width:100%}
+}
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .hero h1{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes up{from{transform:translateY(14%)}}
+  .line div{animation:slide 60s linear infinite}
+  .line:hover div{animation-play-state:paused}
+  @keyframes slide{to{transform:translateX(-50%)}}
+  @supports(animation-timeline:view()){
+    .say span,.say i{animation:lit linear both;animation-timeline:view();animation-range:cover 12% cover 38%}
+    @keyframes lit{from{color:#858585}}
+  }
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main">
+  <a href="#top" data-name>Albin Sayyid Agnar</a><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a>
+  <span class="end"><button class="mode" id="mode" type="button" aria-label="Switch between light and dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg></button><a class="btn" href="#contact">Contact me</a></span>
+</nav></header>
+
+<main id="home">
+  <section class="hero" id="top">
+    <h1>Content strategy from someone who also writes the content.</h1>
+    <div class="top">
+      <div>
+        <p class="lead">I help brands work out what to say, then write the posts, ads, campaigns and articles that say it. In Indonesian and English.</p>
+        <div class="cta"><a class="btn" href="#contact">Contact me</a><a class="text" href="#work">See the work</a></div>
+      </div>
+      <dl class="nums">
+        <div><dt>18K to 500K</dt><dd>followers for @lokersurabayatop</dd></div>
+        <div><dt>104.74x</dt><dd>return on ad spend for Waris Sampoerna Gold</dd></div>
+        <div><dt>10+ clients</dt><dd>handled at PORTA Creative Agency</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band panel">
+    <p class="say" id="say">Most content isn’t badly written. It’s badly decided. Nobody agreed who it was for, what it had to say, or what to leave out. I settle that first. Then I write <i>every</i> <i>word.</i></p>
+    <div class="past"><h3>Where the 5+ years went</h3><p>Books, pop culture, a digital bank, then agency life.</p></div>
+    <ul class="stops">
+      <li><h3>PORTA Creative Agency</h3><small>Senior Content Strategist, Dec 2023 to Oct 2026. Head of content writers, Jun 2025 to Jun 2026.</small><p>Content plans, captions, scripts, landing pages, ads, SEO articles and KOL briefs. I also led the writing team and edited its work.</p></li>
+      <li><h3>Bank Neo Commerce</h3><small>SEO Blog Content Writer, Feb 2021 to Nov 2023</small><p>Keyword research, SEO articles and Neo Daily, the articles inside the neobank app.</p></li>
+      <li><h3>IDN Times</h3><small>Community Editor, freelance, Dec 2020 to Dec 2022</small><p>Entertainment and pop culture articles for the Indonesian media site.</p></li>
+      <li><h3>Gramedia Digital</h3><small>Content Writer, Apr to Sep 2020</small><p>SEO articles, author interviews and the email newsletter, plus copy for Martha Tilaar and GSK.</p></li>
+    </ul>
+  </section>
+
+  <section class="band" id="work">
+    <h2>Selected work</h2>
+    <p class="lead">Different industries, same process: find the point, then make it clear.</p>
+    <div class="rows">
+      <a class="row" href="#case-loker">
+        <div class="thumb pic"><img src="img/loker-1.jpg" alt=""><img src="img/loker-2.jpg" alt=""><img src="img/loker-3.jpg" alt=""></div>
+        <div><h3>From 18,000 to 500,000 followers for a job vacancy account</h3><p>KOL briefs for Lokersurabayatop, part of Jobstreet Express.</p></div>
+        <span class="pill">Read case study</span>
+      </a>
+      <a class="row" href="#case-waris">
+        <div class="thumb pic"><img src="img/waris-ad.jpg" alt="" style="object-position:50% 0"></div>
+        <div><h3>132 gold purchases from about Rp5.3 million in ads</h3><p>Ad copy and a brand campaign for Waris Sampoerna Gold.</p></div>
+        <span class="pill">Read case study</span>
+      </a>
+      <a class="row" href="#case-neo">
+        <div class="thumb pic"><img src="img/neo-1.jpg" alt="" style="object-position:50% 0"><img src="img/neo-2.jpg" alt="" style="object-position:50% 0"></div>
+        <div><h3>The bank article that Google used as its answer</h3><p>SEO and in-app articles for Bank Neo Commerce.</p></div>
+        <span class="pill">Read case study</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/jimjokerid/">
+        <div class="thumb pic"><img src="img/jim-1.jpg" alt=""><img src="img/jim-2.jpg" alt=""><img src="img/jim-3.jpg" alt=""></div>
+        <div><h3>Three posts, more than 240,000 views for Jim Joker</h3><p>Instagram content for a local footwear brand. The top post reached 84,371 views and 855 saves.</p></div>
+        <span class="pill">See on Instagram</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Client logos. To add one, put a square image in img/ and add it here. -->
+  <div class="line" aria-hidden="true"><div><p><img src="img/logo-waris.jpg" alt="" width="240" height="240"><img src="img/logo-siloam.jpg" alt="" width="240" height="240"><img src="img/logo-jim.jpg" alt="" width="240" height="240"><img src="img/logo-hojiak.jpg" alt="" width="240" height="240"><img src="img/logo-indocasa.jpg" alt="" width="240" height="240"><img src="img/logo-loker.jpg" alt="" width="240" height="240"></p></div></div>
+
+  <section class="band" id="clients" style="padding-top:clamp(40px,5vw,72px)">
+    <h2>Who I’ve written for</h2>
+    <p class="lead">Selected clients at PORTA Creative Agency.</p>
+    <div class="clients">
+      <div><h3>Food and drink</h3><ul><li>Ho Jiak Haymarket, Australia</li><li>YAOYAO Sauerkraut Fish</li><li>Rameshan Surabaya</li><li>Steak With U</li><li>Chris Pork</li><li>Jade Imperial</li></ul></div>
+      <div><h3>Lifestyle</h3><ul><li>Waris Sampoerna Gold</li><li>Indocasa Furniture</li><li>PEXIO Ergonomic Chair</li><li>Mandalika Perfumery</li><li>Heyvisa</li><li>Pet Story Love</li><li>MONTISS Tissue</li><li>Asa Ren</li></ul></div>
+      <div><h3>Fashion</h3><ul><li>Jim Joker</li><li>Sarung AL SAMSI</li><li>Bhaskara Batik</li><li>Macan Gold Jewellery</li></ul></div>
+      <div><h3>And more</h3><ul><li>Siloam Hospitals Surabaya</li><li>Lokersurabayatop</li><li>Infolokermalangtop</li><li>Jackson Active</li><li>Madocks Trading</li><li>TAO Padel Academy Batam</li><li>Spunbound Wahana Promosindo</li><li>Arena Ban</li><li>Sabang Merauke</li></ul></div>
+    </div>
+  </section>
+
+  <section class="band" id="services" style="padding-top:0">
+    <h2>What do you need?</h2>
+    <p class="lead">Open the problem that sounds like yours.</p>
+    <div class="needs" id="needs"></div>
+  </section>
+
+  <section class="band panel" id="process">
+    <h2>New to your industry? Good.</h2>
+    <p class="lead">Your customers are often new to it too. I ask the questions they would ask, and the process makes sure I get the answers right.</p>
+    <ol class="steps">
+      <li><h3>Learn</h3><p>I start with deep research: your brand, your audience, and what you and your competitors already say.</p></li>
+      <li><h3>Decide</h3><p>We agree on who it’s for, what they need to hear and what to leave out, before I draft anything.</p></li>
+      <li><h3>Write</h3><p>You get finished content, with a clear hook and one message in each piece.</p></li>
+      <li><h3>Refine</h3><p>I edit closely. We review it together, and I tighten every line before it goes out.</p></li>
+    </ol>
+  </section>
+
+  <section class="band" id="articles">
+    <h2>Read my writing</h2>
+    <p class="lead">Published in Indonesian, with English translations of the titles.</p>
+    <ul class="pub">
+      <li><a href="https://sampoernagold.com/news/mengenal-dollar-cost-averaging-metode-investasi-anti-overthinking"><b lang="id">Mengenal Dollar Cost Averaging, Metode Investasi Anti Overthinking!</b><span>Sampoerna Gold</span><small>Meet dollar-cost averaging, the anti-overthinking way to invest</small></a></li>
+      <li><a href="https://sampoernagold.com/news/apa-itu-perang-dagang-yang-bikin-harga-emas-terbang"><b lang="id">Apa itu Perang Dagang yang Bikin Harga Emas Terbang?</b><span>Sampoerna Gold</span><small>What is the trade war that’s sending gold prices flying?</small></a></li>
+      <li><a href="https://www.idntimes.com/hype/entertainment/srimulat-jembatan-komedi-antar-generasi-c1c2-01-q2xw2-f01rg8"><b lang="id">Srimulat: Hil yang Mustahal, Jembatan Komedi antar Generasi</b><span>IDN Times</span><small>On the Srimulat film, a comedy bridge between generations</small></a></li>
+      <li><a href="https://www.idntimes.com/hype/entertainment/8-episode-black-mirror-terbaik-yang-wajib-kalian-tonton-01-q2xw2-226tk9"><b lang="id">8 Episode Black Mirror Terbaik yang Wajib Kalian Tonton</b><span>IDN Times</span><small>The 8 best Black Mirror episodes you have to watch</small></a></li>
+      <li><div><b>Ensiklophobia and Phases of the Heart</b><span>Books, 2020</span><small>I contributed to both with the team at Riliv. Published by Elex Media Komputindo.</small></div></li>
+    </ul>
+    <div class="cta"><a class="pill" href="https://www.idntimes.com/author/albin-sayyid-agnar-caesar-purwanto-q2xw2">More on IDN Times</a><a class="pill" href="https://www.gramedia.com/blog/author/albin-sayyid-agnar/">More on Gramedia</a></div>
+  </section>
+
+  <section class="band about" id="about" style="padding-top:0">
+    <img class="photo" src="img/asa.jpg" alt="Portrait of Asa in glasses and an open shirt, arms folded">
+    <div>
+      <h2>Hi, I’m Asa</h2>
+      <p class="lead">I’m a content strategist, copywriter and content writer with more than five years’ experience. I love deep research, pop culture and the creative industries, and I have a sharp eye for editing.</p>
+      <p style="margin-top:16px">Strategy often gets lost when it’s handed to someone else to write. I do both, so the reasoning behind your message is still there in the final sentence.</p>
+      <p>I’ve led a team of writers, and I’m certified in content writing, UX writing and AI prompting.</p>
+    </div>
+  </section>
+
+  <section class="band panel contact" id="contact">
+    <div>
+      <h2>Let’s collaborate!</h2>
+      <p class="lead">Send me a message about your project. I’ll tell you whether I’m the right person for it, and what I’d do first.</p>
+    </div>
+    <div>
+      <div class="cta"><a class="btn wa" hidden>WhatsApp <span class="wa-no"></span></a></div>
+      <p style="margin-top:18px">Prefer email? <span id="mail"></span></p>
+      <p style="margin-top:10px">Or find me on <a href="https://www.linkedin.com/in/albinsayyidagnar/">LinkedIn</a></p>
+    </div>
+  </section>
+</main>
+
+<main id="case-loker" class="case" hidden>
+  <section class="band">
+    <a class="text" href="#work">Back to all work</a>
+    <h1 style="max-width:20ch;margin-top:12px">From 18,000 to 500,000 followers</h1>
+    <p class="lead">Lokersurabayatop shares job vacancies in Surabaya on Instagram. “Loker” is short for <span lang="id">lowongan kerja</span>, or job vacancy.</p>
+    <dl class="nums wide"><div><dt>18K</dt><dd>followers in late 2023</dd></div><div><dt>500K</dt><dd>followers by May 2026</dd></div><div><dt>510K</dt><dd>plays on the most-watched of these three videos</dd></div></dl>
+  </section>
+  <section class="band" style="padding-top:0">
+    <div class="seg len" role="group" aria-label="Case study length"><button aria-pressed="true" data-v="full">Full version</button><button aria-pressed="false" data-v="short">30-second version</button></div>
+    <p class="lead short" hidden style="margin-top:36px">The account is for people looking for semi-skilled work. So the strategy used local creators they could relate to, and I wrote the briefs. The account grew from 18,000 to 500,000 followers.</p>
+    <div class="full" style="margin-top:44px">
+      <div class="story"><h2>The audience</h2><div><p>The account is for people looking for work as cashiers, waiting staff, admins and similar roles in Surabaya. Many are blue-collar workers.</p></div></div>
+      <div class="story"><h2>The idea</h2><div><p>One of the growth strategies was to work with local KOLs, or creators, that this audience could relate to.</p></div></div>
+      <div class="story"><h2>My part</h2><div><p>I wrote the KOL briefs: the documents that tell a creator who they’re talking to and what the video needs to get across.</p></div></div>
+    </div>
+  </section>
+  <section class="band panel">
+    <h2>The videos</h2>
+    <div class="gal three">
+      <figure><img src="img/loker-1.jpg" alt="Creator in a motorcycle helmet speaking to the camera"><figcaption>220K plays</figcaption></figure>
+      <figure><img src="img/loker-2.jpg" alt="Creator in front of a cashier job advert"><figcaption>510K plays</figcaption></figure>
+      <figure><img src="img/loker-3.jpg" alt="Creator in a high-visibility vest beside a street sign"><figcaption>73.7K plays</figcaption></figure>
+    </div>
+    <p style="margin-top:28px;color:var(--soft)">The KOL videos were one part of the account’s growth strategy. Made at PORTA Creative Agency.</p>
+    <div class="cta"><a class="pill" href="https://www.instagram.com/lokersurabayatop/">See @lokersurabayatop</a></div>
+  </section>
+  <section class="band"><div class="story"><h2>Have a similar problem?</h2><div><p>If your account posts regularly but isn’t growing, let’s look at who it’s really talking to.</p><div class="cta"><a class="btn" href="#contact">Contact me</a><a class="text" href="#work">See more work</a></div></div></div></section>
+</main>
+
+<main id="case-waris" class="case" hidden>
+  <section class="band">
+    <a class="text" href="#work">Back to all work</a>
+    <h1 style="max-width:22ch;margin-top:12px">Rp557.5 million in gold sales from about Rp5.3 million in ads</h1>
+    <p class="lead">Waris Sampoerna Gold sells gold as an investment. I wrote copy for its Shopee ads, its social content and a brand campaign.</p>
+    <dl class="nums wide"><div><dt>104.74x</dt><dd>return on ad spend</dd></div><div><dt>132</dt><dd>purchases</dd></div><div><dt>Rp40,326</dt><dd>ad cost per purchase</dd></div></dl>
+  </section>
+  <section class="band" style="padding-top:0">
+    <div class="seg len" role="group" aria-label="Case study length"><button aria-pressed="true" data-v="full">Full version</button><button aria-pressed="false" data-v="short">30-second version</button></div>
+    <p class="lead short" hidden style="margin-top:36px">The ads asked people to finish buying the gold in their cart, and brought in 132 purchases. A separate campaign, #PegangMasaDepan, gave people a reason to trust gold for the long term.</p>
+    <div class="full" style="margin-top:44px">
+      <div class="story"><h2>Two jobs</h2><div><p>The ads had to sell now. They ran as CPAS, a Meta ad format that sends people to a brand’s shop on a marketplace, in this case Shopee.</p><p>The campaign had to build awareness, and engage both loyal customers and new audiences.</p></div></div>
+      <div class="story"><h2>Two messages</h2><div><p>For the ads: it’s already in your cart, so check out.</p><p>For the campaign: gold is something you can hold, prove and pass on. That supports six years of positioning Waris as a long-term investment partner.</p></div></div>
+    </div>
+  </section>
+  <section class="band panel">
+    <h2>The ad</h2>
+    <p class="lead">Choose any line to see what it does.</p>
+    <div class="tools"><div class="seg lang" role="group" aria-label="Language"><button aria-pressed="true" data-v="id">Bahasa Indonesia</button><button aria-pressed="false" data-v="en">In English</button></div></div>
+    <div class="ad">
+      <img src="img/waris-ad.jpg" alt="Waris Sampoerna Gold advert showing gold bars on shop shelves, with the Shopee logo">
+      <div>
+        <div class="lines">
+          <p><span class="mark" role="button" tabindex="0" data-en="Don’t just leave it sitting in your cart!">Jangan dianggurin di keranjang aja!</span></p>
+          <p><span class="mark" role="button" tabindex="0" data-en="Go on, check out and use your discount!">Yuk, segera check out dan pakai diskonnya!</span></p>
+          <p><span class="mark" role="button" tabindex="0" data-en="Limited, only while stocks last!">Terbatas hanya sampai persediaan masih ada!</span></p>
+        </div>
+        <div class="why" aria-live="polite" style="grid-template-columns:minmax(0,1fr)"><b id="wt"></b><p id="wp"></p></div>
+      </div>
+    </div>
+    <p style="margin-top:24px;color:var(--soft)">Results are for the whole ad campaign in 2024 to 2025, not the copy alone. Ad spend is an estimate.</p>
+  </section>
+  <section class="band">
+    <h2 style="font-size:clamp(34px,6vw,88px)">#PegangMasaDepan</h2>
+    <p class="lead">“Hold the future.” I worked with the campaign strategist on the idea, and we told it from several points of view across social media.</p>
+    <div class="gal">
+      <figure><a href="https://www.instagram.com/p/DOVuUqjEwLZ/"><img src="img/waris-film.jpg" alt="Campaign visual with the line: A future you can hold"><figcaption>A future you can hold</figcaption></a></figure>
+      <figure><a href="https://www.instagram.com/p/DOBFcakiQyo/"><img src="img/waris-1.jpg" alt="Post showing two people talking on a sofa"><figcaption>Family</figcaption></a></figure>
+      <figure><a href="https://www.instagram.com/p/DN8RwJ_EuEA/"><img src="img/waris-2.jpg" alt="Post showing a warmly lit restaurant"><figcaption>Familiar choices</figcaption></a></figure>
+      <figure><a href="https://www.instagram.com/p/DOdaXOoDdg3/"><img src="img/waris-3.jpg" alt="Post about underrating small change, with a hand holding banknotes"><figcaption>Small change</figcaption></a></figure>
+      <figure><a href="https://www.instagram.com/p/DOLY2G6CfFo/"><img src="img/waris-4.jpg" alt="Post showing two Waris gold packs"><figcaption>The product</figcaption></a></figure>
+    </div>
+    <p style="margin-top:28px">The campaign also included a talk show with Theo Derick, “From Zero to Financial Freedom”.</p>
+  </section>
+  <section class="band"><div class="story"><h2>Have a similar problem?</h2><div><p>If your ads get attention but not sales, let’s look at what they’re asking people to do.</p><div class="cta"><a class="btn" href="#contact">Contact me</a><a class="text" href="#work">See more work</a></div></div></div></section>
+</main>
+
+<main id="case-neo" class="case" hidden>
+  <section class="band">
+    <a class="text" href="#work">Back to all work</a>
+    <h1 style="max-width:20ch;margin-top:12px">The bank article that Google used as its answer</h1>
+    <p class="lead">For almost three years I wrote about money for Bank Neo Commerce, on its blog and inside its neobank app.</p>
+    <dl class="nums wide"><div><dt>Featured</dt><dd>by Google for “jenis income” (types of income) in 2023</dd></div><div><dt>17K</dt><dd>in-app views for the same article</dd></div><div><dt>12K</dt><dd>in-app views for “Cash or cashless?”</dd></div></dl>
+  </section>
+  <section class="band" style="padding-top:0">
+    <div class="seg len" role="group" aria-label="Case study length"><button aria-pressed="true" data-v="full">Full version</button><button aria-pressed="false" data-v="short">30-second version</button></div>
+    <p class="lead short" hidden style="margin-top:36px">I used keyword research to find what people were already searching for, then answered it in friendly, everyday Indonesian. One of those answers became Google’s featured result.</p>
+    <div class="full" style="margin-top:44px">
+      <div class="story"><h2>The job</h2><div><p>Plan and write articles for two in-app channels, Neo Daily and Neo Wealth, and for the bank’s blog.</p></div></div>
+      <div class="story"><h2>The method</h2><div><p>I researched keywords in Ahrefs, and planned each month’s topics with the other writer and the Creative Head. The headlines ask what readers ask, in the words they’d use.</p></div></div>
+    </div>
+  </section>
+  <section class="band panel">
+    <h2>The headlines</h2>
+    <div class="tools"><div class="seg lang" role="group" aria-label="Language"><button aria-pressed="true" data-v="id">Bahasa Indonesia</button><button aria-pressed="false" data-v="en">In English</button></div></div>
+    <div class="lines" style="margin-top:32px">
+      <span data-en="For everyday payments, is cash or cashless better?">Buat Bayar-bayar, Mending Cash atau Cashless?</span>
+      <span data-en="Which 7 types of income can make you rich?">7 Jenis Income yang Bisa Bikin Kaya, Apa Saja?</span>
+    </div>
+    <div class="gal three">
+      <figure><img src="img/neo-1.jpg" alt="The cash or cashless article in the neobank app, 12K views"><figcaption>Neo Daily, 12K views</figcaption></figure>
+      <figure><img src="img/neo-2.jpg" alt="The seven types of income article in the neobank app, 17K views"><figcaption>Neo Wealth, 17K views</figcaption></figure>
+      <figure><img src="img/neo-google.jpg" alt="Google results for jenis income, with the Bank Neo Commerce article as the featured answer"><figcaption>Google’s featured answer</figcaption></figure>
+    </div>
+  </section>
+  <section class="band"><div class="story"><h2>Have a similar problem?</h2><div><p>If your customers have questions and Google sends them to someone else, let’s fix that.</p><div class="cta"><a class="btn" href="#contact">Contact me</a><a class="text" href="#work">See more work</a></div></div></div></section>
+</main>
+
+<footer><span>Content strategy, copywriting and content writing</span><a class="text wa" hidden>WhatsApp</a><a class="text" href="https://www.linkedin.com/in/albinsayyidagnar/">LinkedIn</a><a class="text" href="https://www.instagram.com/asacp/">Instagram</a><a class="text" href="#top">Back to top</a></footer>
+<div class="dock"><a class="btn" href="#contact">Contact me</a></div>
+
+<script>
+{
+  // Your settings. Fill these in to connect the site.
+  const SITE = {
+    name: 'Albin Sayyid Agnar',     // your name; fills the header and the browser tab
+    email: 'albinsayyidagnar@gmail.com',    // where enquiries go, e.g. hello@yourdomain.com
+    whatsapp: '6287703282235'  // country code first, digits only; empty hides every WhatsApp link
+  };
+
+  const $ = id => document.getElementById(id);
+
+  const needs = [
+    ['We post every week, but we’re not growing', 'Social media strategy', 'A content plan built around who you want to reach, then the captions, scripts, Stories and creator briefs to carry it out.', 'Content plan, captions and scripts, KOL briefs', 'case-loker', 'See Lokersurabayatop'],
+    ['Our ads get attention, but not sales', 'Ad and campaign copy', 'One clear message for each ad, landing page or campaign, written to get a specific person to do a specific thing.', 'Campaign message, ad copy, landing page copy', 'case-waris', 'See Waris Sampoerna Gold'],
+    ['Customers can’t find us on Google', 'SEO articles', 'Articles that answer the questions your customers already search for, in language they enjoy reading.', 'Keyword research, monthly topics, finished articles', 'case-neo', 'See Bank Neo Commerce']
+  ];
+  $('needs').innerHTML = needs.map(([q, s, d, g, to, l], i) =>
+    `<details name="need"${i ? '' : ' open'}><summary><q>${q}</q><small>${s}</small></summary><div class="in"><p>${d}</p><p class="get">You get: ${g[0].toLowerCase() + g.slice(1)}</p><div><a class="pill" href="#${to}">${l}</a></div></div></details>`).join('');
+
+  // Your name in the header and the browser tab.
+  if (SITE.name) {
+    const words = SITE.name.trim().split(/\s+/);
+    document.querySelectorAll('[data-name]').forEach(e => { e.innerHTML = '<span></span><span class="rest"></span>'; e.firstChild.textContent = words[0]; e.lastChild.textContent = words.slice(1).join(' '); });
+    document.title = SITE.name + ', content strategist and writer';
+  }
+  // Light and dark mode: follows the visitor's device until they press the button.
+  const root = document.documentElement, mode = $('mode'), device = matchMedia('(prefers-color-scheme:dark)');
+  const now = () => root.dataset.theme || (device.matches ? 'dark' : 'light');
+  const label = () => {
+    mode.dataset.now = now();
+    mode.setAttribute('aria-label', now() === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  };
+  mode.addEventListener('click', () => {
+    root.dataset.theme = now() === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+  });
+  new MutationObserver(label).observe(root, {attributeFilter: ['data-theme']});
+  device.addEventListener('change', label);
+  label();
+
+  // Repeat the logos so the moving line never runs out.
+  const logos = document.querySelector('.line div');
+  for (let i = 0; i < 7; i++) logos.append(logos.firstElementChild.cloneNode(true));
+
+  // Light the statement up word by word as it scrolls into view.
+  const line = $('say');
+  line.replaceChildren(...[...line.childNodes].flatMap(n => n.nodeType === 3
+    ? n.data.split(/(\s+)/).map(t => t.trim() ? Object.assign(document.createElement('span'), {textContent: t}) : ' ')
+    : [n]));
+
+  // The homepage and each case study have their own link, such as #case-waris.
+  const cases = [...document.querySelectorAll('.case')];
+  const show = () => {
+    const id = location.hash.slice(1), open = cases.find(c => c.id === id);
+    $('home').hidden = !!open;
+    cases.forEach(c => { c.hidden = c !== open; });
+    const el = !open && id && $(id);
+    if (open || id === 'top') scrollTo({top: 0, behavior: 'instant'});
+    else if (el) el.scrollIntoView();
+  };
+  addEventListener('hashchange', show);
+  show();
+
+  const segment = (box, pick) => box.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    for (const x of box.children) x.setAttribute('aria-pressed', x === b);
+    pick(b.dataset.v);
+  });
+  document.querySelectorAll('.len').forEach(box => segment(box, v => {
+    const c = box.closest('.case');
+    c.querySelector('.full').hidden = v !== 'full';
+    c.querySelector('.short').hidden = v !== 'short';
+  }));
+  document.querySelectorAll('.lang').forEach(box => {
+    const lines = [...box.closest('section').querySelectorAll('[data-en]')];
+    lines.forEach(l => { l.dataset.id = l.textContent; l.lang = 'id'; });
+    segment(box, v => lines.forEach(l => { l.textContent = l.dataset[v]; l.lang = v; }));
+  });
+
+  const notes = [
+    ['Talks to people who already want it', 'If it’s in your cart, you don’t need convincing about gold. You need a nudge. The everyday phrasing makes it sound like a friend, not a bank.'],
+    ['One action, one reason', 'It names the exact next step, checking out, and puts the discount right beside it.'],
+    ['A reason to do it today', 'A cart can wait forever. Limited stock is what makes waiting feel risky.']
+  ];
+  const marks = [...document.querySelectorAll('.mark')];
+  const explain = n => {
+    marks.forEach((m, i) => m.setAttribute('aria-pressed', i === n));
+    $('wt').textContent = notes[n][0];
+    $('wp').textContent = notes[n][1];
+  };
+  marks.forEach((m, i) => {
+    m.addEventListener('click', () => explain(i));
+    m.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); explain(i); } });
+  });
+  explain(0);
+
+  const waLink = text => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
+  if (SITE.whatsapp) {
+    document.querySelectorAll('.wa').forEach(a => { a.href = waLink('Hi Asa, I found your portfolio and would like to talk about a project.'); a.hidden = false; });
+    document.querySelector('.wa-no').textContent = '+' + SITE.whatsapp.replace(/^(62)(\d{3})(\d{4})/, '$1 $2 $3 ');
+  }
+  if (SITE.email) {
+    const a = document.createElement('a');
+    a.href = 'mailto:' + SITE.email;
+    a.textContent = SITE.email;
+    $('mail').replaceWith(a);
+  }
+
+}
+</script>
+</body>
+</html>
