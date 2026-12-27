@@ -114,9 +114,6 @@ summary::after{content:"";width:22px;height:22px;background:linear-gradient(curr
 .in div{display:flex;flex-wrap:wrap;gap:10px}
 .get{color:var(--soft)}
 
-.steps{margin-top:48px}
-.steps li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px clamp(20px,3vw,48px);align-items:baseline;padding:22px 0;border-top:1.5px solid var(--line)}
-.steps h3{font-size:clamp(30px,3.8vw,54px);letter-spacing:-.035em}
 
 /* Quotes */
 .quotes{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:40px}
@@ -206,7 +203,7 @@ img.photo{display:block;object-fit:cover;object-position:50% 20%;padding:0}
   .contact,.top{grid-template-columns:minmax(0,1fr)}.stops,.clients{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:640px){
-  .stops,.clients,.ad,.row,.about,.story,.why,.steps li{grid-template-columns:minmax(0,1fr)}
+  .stops,.clients,.ad,.row,.about,.story,.why{grid-template-columns:minmax(0,1fr)}
   .row .pill{grid-column:auto;justify-self:start}
   summary{grid-template-columns:minmax(0,1fr) 24px}summary small{grid-row:2}
   .photo{max-width:300px}
@@ -311,18 +308,7 @@ img.photo{display:block;object-fit:cover;object-position:50% 20%;padding:0}
     <div class="needs" id="needs"></div>
   </section>
 
-  <section class="band panel" id="process">
-    <h2>New to your industry? Good.</h2>
-    <p class="lead">Your customers are often new to it too. I ask the questions they would ask, and the process makes sure I get the answers right.</p>
-    <ol class="steps">
-      <li><h3>Learn</h3><p>I start with deep research: your brand, your audience, and what you and your competitors already say.</p></li>
-      <li><h3>Decide</h3><p>We agree on who it’s for, what they need to hear and what to leave out, before I draft anything.</p></li>
-      <li><h3>Write</h3><p>You get finished content, with a clear hook and one message in each piece.</p></li>
-      <li><h3>Refine</h3><p>I edit closely. We review it together, and I tighten every line before it goes out.</p></li>
-    </ol>
-  </section>
-
-  <section class="band" id="articles">
+  <section class="band" id="articles" style="padding-top:0">
     <h2>Read my writing</h2>
     <p class="lead">Published in Indonesian, with English translations of the titles.</p>
     <ul class="pub">
