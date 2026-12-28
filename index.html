@@ -173,6 +173,7 @@ img{max-width:100%;display:block}
 .nums.wide dt{font-size:clamp(36px,4.6vw,68px)}
 .stops{grid-template-columns:repeat(4,minmax(0,1fr))}
 .stops small{font-size:16px;color:var(--soft)}
+.stops .co{width:148px;height:auto;border-radius:12px;margin-bottom:8px}
 .thumb.pic{padding:0;flex-direction:row;justify-content:stretch}
 .thumb.pic img{flex:1 1 0;width:0;height:100%;object-fit:cover;transition:transform .4s}
 a.row:hover .pic img{transform:scale(1.03)}
@@ -181,11 +182,12 @@ a.row:hover .pic img{transform:scale(1.03)}
 .clients li{color:var(--soft)}
 .pub{margin-top:48px;border-bottom:1.5px solid var(--line)}
 .pub li{border-top:1.5px solid var(--line)}
-.pub a,.pub div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;align-items:baseline;padding:20px 0;text-decoration:none}
+.pub a,.pub div{display:grid;grid-template-columns:200px minmax(0,1fr) auto;grid-template-rows:auto 1fr;gap:4px 28px;align-items:baseline;padding:20px 0;text-decoration:none}
 .pub b{font-size:clamp(21px,2.1vw,29px);font-weight:500;line-height:1.2;letter-spacing:-.02em}
 .pub a:hover b{text-decoration:underline;text-decoration-thickness:2px}
 .pub span{color:var(--soft)}
-.pub small{grid-column:1/-1;font-size:17px;color:var(--soft)}
+.pub img{grid-row:1/3;align-self:start;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.pub small{grid-column:2/-1;font-size:17px;color:var(--soft)}
 img.photo{display:block;object-fit:cover;object-position:50% 20%;padding:0}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:16px;margin-top:32px;align-items:start}
 .gal img{width:100%;border-radius:14px}
@@ -203,6 +205,7 @@ img.photo{display:block;object-fit:cover;object-position:50% 20%;padding:0}
   .contact,.top{grid-template-columns:minmax(0,1fr)}.stops,.clients{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:640px){
+  .pub a,.pub div{grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:16px}.pub img{grid-row:1/4}.pub small,.pub span{grid-column:2;font-size:16px}.pub span{grid-row:3}
   .stops,.clients,.ad,.row,.about,.story,.why{grid-template-columns:minmax(0,1fr)}
   .row .pill{grid-column:auto;justify-self:start}
   summary{grid-template-columns:minmax(0,1fr) 24px}summary small{grid-row:2}
@@ -254,10 +257,10 @@ img.photo{display:block;object-fit:cover;object-position:50% 20%;padding:0}
     <p class="say" id="say">Most content isn’t badly written. It’s badly decided. Nobody agreed who it was for, what it had to say, or what to leave out. I settle that first. Then I write <i>every</i> <i>word.</i></p>
     <div class="past"><h3>Where the 5+ years went</h3><p>Books, pop culture, a digital bank, then agency life.</p></div>
     <ul class="stops">
-      <li><h3>PORTA Creative Agency</h3><small>Senior Content Strategist, Dec 2023 to Oct 2026. Head of content writers, Jun 2025 to Jun 2026.</small><p>Content plans, captions, scripts, landing pages, ads, SEO articles and KOL briefs. I also led the writing team and edited its work.</p></li>
-      <li><h3>Bank Neo Commerce</h3><small>SEO Blog Content Writer, Feb 2021 to Nov 2023</small><p>Keyword research, SEO articles and Neo Daily, the articles inside the neobank app.</p></li>
-      <li><h3>IDN Times</h3><small>Community Editor, freelance, Dec 2020 to Dec 2022</small><p>Entertainment and pop culture articles for the Indonesian media site.</p></li>
-      <li><h3>Gramedia Digital</h3><small>Content Writer, Apr to Sep 2020</small><p>SEO articles, author interviews and the email newsletter, plus copy for Martha Tilaar and GSK.</p></li>
+      <li><img class="co" src="img/co-porta.jpg" width="418" height="158" alt=""><h3>PORTA Creative Agency</h3><small>Senior Content Strategist, Dec 2023 to Oct 2026. Head of content writers, Jun 2025 to Jun 2026.</small><p>Content plans, captions, scripts, landing pages, ads, SEO articles and KOL briefs. I also led the writing team and edited its work.</p></li>
+      <li><img class="co" src="img/co-neo.jpg" width="418" height="158" alt=""><h3>Bank Neo Commerce</h3><small>SEO Blog Content Writer, Feb 2021 to Nov 2023</small><p>Keyword research, SEO articles and Neo Daily, the articles inside the neobank app.</p></li>
+      <li><img class="co" src="img/co-idn.jpg" width="418" height="158" alt=""><h3>IDN Times</h3><small>Community Editor, freelance, Dec 2020 to Dec 2022</small><p>Entertainment and pop culture articles for the Indonesian media site.</p></li>
+      <li><img class="co" src="img/co-gramedia.jpg" width="418" height="158" alt=""><h3>Gramedia Digital</h3><small>Content Writer, Apr to Sep 2020</small><p>SEO articles, author interviews and the email newsletter, plus copy for Martha Tilaar and GSK.</p></li>
     </ul>
   </section>
 
@@ -312,11 +315,11 @@ img.photo{display:block;object-fit:cover;object-position:50% 20%;padding:0}
     <h2>Read my writing</h2>
     <p class="lead">Published in Indonesian, with English translations of the titles.</p>
     <ul class="pub">
-      <li><a href="https://sampoernagold.com/news/mengenal-dollar-cost-averaging-metode-investasi-anti-overthinking"><b lang="id">Mengenal Dollar Cost Averaging, Metode Investasi Anti Overthinking!</b><span>Sampoerna Gold</span><small>Meet dollar-cost averaging, the anti-overthinking way to invest</small></a></li>
-      <li><a href="https://sampoernagold.com/news/apa-itu-perang-dagang-yang-bikin-harga-emas-terbang"><b lang="id">Apa itu Perang Dagang yang Bikin Harga Emas Terbang?</b><span>Sampoerna Gold</span><small>What is the trade war that’s sending gold prices flying?</small></a></li>
-      <li><a href="https://www.idntimes.com/hype/entertainment/srimulat-jembatan-komedi-antar-generasi-c1c2-01-q2xw2-f01rg8"><b lang="id">Srimulat: Hil yang Mustahal, Jembatan Komedi antar Generasi</b><span>IDN Times</span><small>On the Srimulat film, a comedy bridge between generations</small></a></li>
-      <li><a href="https://www.idntimes.com/hype/entertainment/8-episode-black-mirror-terbaik-yang-wajib-kalian-tonton-01-q2xw2-226tk9"><b lang="id">8 Episode Black Mirror Terbaik yang Wajib Kalian Tonton</b><span>IDN Times</span><small>The 8 best Black Mirror episodes you have to watch</small></a></li>
-      <li><div><b>Ensiklophobia and Phases of the Heart</b><span>Books, 2020</span><small>I contributed to both with the team at Riliv. Published by Elex Media Komputindo.</small></div></li>
+      <li><a href="https://sampoernagold.com/news/mengenal-dollar-cost-averaging-metode-investasi-anti-overthinking"><img src="img/read-dca.jpg" width="480" height="270" alt="" loading="lazy"><b lang="id">Mengenal Dollar Cost Averaging, Metode Investasi Anti Overthinking!</b><span>Sampoerna Gold</span><small>Meet dollar-cost averaging, the anti-overthinking way to invest</small></a></li>
+      <li><a href="https://sampoernagold.com/news/apa-itu-perang-dagang-yang-bikin-harga-emas-terbang"><img src="img/read-dagang.jpg" width="480" height="270" alt="" loading="lazy"><b lang="id">Apa itu Perang Dagang yang Bikin Harga Emas Terbang?</b><span>Sampoerna Gold</span><small>What is the trade war that’s sending gold prices flying?</small></a></li>
+      <li><a href="https://www.idntimes.com/hype/entertainment/srimulat-jembatan-komedi-antar-generasi-c1c2-01-q2xw2-f01rg8"><img src="img/read-srimulat.jpg" width="480" height="270" alt="" loading="lazy"><b lang="id">Srimulat: Hil yang Mustahal, Jembatan Komedi antar Generasi</b><span>IDN Times</span><small>On the Srimulat film, a comedy bridge between generations</small></a></li>
+      <li><a href="https://www.idntimes.com/hype/entertainment/8-episode-black-mirror-terbaik-yang-wajib-kalian-tonton-01-q2xw2-226tk9"><img src="img/read-mirror.jpg" width="480" height="270" alt="" loading="lazy"><b lang="id">8 Episode Black Mirror Terbaik yang Wajib Kalian Tonton</b><span>IDN Times</span><small>The 8 best Black Mirror episodes you have to watch</small></a></li>
+      <li><div><img src="img/read-books.jpg" width="480" height="270" alt="" loading="lazy"><b>Ensiklophobia and Phases of the Heart</b><span>Books, 2020</span><small>I contributed to both with the team at Riliv. Published by Elex Media Komputindo.</small></div></li>
     </ul>
     <div class="cta"><a class="pill" href="https://www.idntimes.com/author/albin-sayyid-agnar-caesar-purwanto-q2xw2">More on IDN Times</a><a class="pill" href="https://www.gramedia.com/blog/author/albin-sayyid-agnar/">More on Gramedia</a></div>
   </section>
